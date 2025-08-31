@@ -19,3 +19,9 @@ install packages for the backend
       bcryptjs connect-mongodb-session dotenv  graphql-passport passport mongoose 
 
 
+
+
+frontend: 
+---------
+   - npm create vite@latest 
+   - 
