@@ -1,23 +1,10 @@
-import HistoryCard from "./components/HistoryCard";
+import { Outlet } from "react-router-dom";
 
 function App() {
   return (
-    <div className="mx-auto max-w-2xl">
-      <HistoryContainer />
-    </div>
-  );
-}
-
-function HistoryContainer() {
-  return (
-    <div className="flex flex-col space-y-4">
-      <h2 className="text-2xl font-bold">History</h2>
-      <div className="flex space-x-4 justify-between flex-wrap gap-6">
-        <HistoryCard />
-        <HistoryCard />
-        <HistoryCard />
-        <HistoryCard />
-      </div>
+    <div>
+      <h1>App</h1>
+      <Outlet />;
     </div>
   );
 }
